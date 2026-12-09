@@ -1,5 +1,6 @@
 // *Hallo Welt* in Hardware: lasse die eingebaute LED blinken.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-Arduino-UNO_R3
 
 // die eingebaute LED
 const int ledPin = LED_BUILTIN;
