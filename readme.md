@@ -34,7 +34,7 @@ Also z.B. bei der Klimaanlage: `Wenn die Temperatur über 30°C steigt, dann sch
 
 Dafür besitzt der Mikrocontroller viele Ein- und Ausgänge (Inputs und Outputs).  
 Diese sind elektrische Anschlüsse, an die verschiedene technische Komponenten, wie Sensoren oder auch Aktoren (Motoren, Leuchten etc.), angeschlossen werden können.  
-Um Zeitliche Abfolgen verarbeiten zu können das der Mikrocontroller sogenannte `Timer`. Diese helfen zum Beispiel die _Laufzeit_ in Millisekunden seit dem Start des Sketches zu messen.  
+Um zeitliche Abfolgen verarbeiten zu können, hat der Mikrocontroller sogenannte `Timer`. Diese helfen zum Beispiel die _Laufzeit_ in Millisekunden seit dem Start des Sketches zu messen.  
 Wird der Mikrocontroller entsprechend programmiert, können diese Komponenten logisch miteinander verknüpft werden.  
 Dadurch können die Komponenten gemeinsam eine technische Aufgabe erfüllen.
 
